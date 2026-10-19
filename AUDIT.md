@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-10
 
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 2 repositories; README.md now lists 3 (the SUDARSHANCHAUDHARI profile repository was added on 2026-10-19), so the figures below are out of date.
+
 ## Summary
 
 - Repositories: 2
