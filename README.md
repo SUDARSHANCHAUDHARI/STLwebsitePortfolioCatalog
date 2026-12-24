@@ -1,11 +1,12 @@
 # STL Website Portfolio Catalog
 
-Private umbrella catalog for the **3** repositories in the SudarshanTechLabs **STL Website Portfolio** category.
+Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **STL Website Portfolio** category.
 
 ## Repositories
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
+| [.github](https://github.com/SUDARSHANCHAUDHARI/.github) | Default community-health files (SECURITY.md) for SudarshanTechLabs repositories. | Unknown | Public |
 | [GithubPortfolio](https://github.com/SUDARSHANCHAUDHARI/GithubPortfolio) | Professional GitHub portfolio showcasing 39+ repositories including 15+ Android apps and automation tools | HTML | Public |
 | [SUDARSHANCHAUDHARI](https://github.com/SUDARSHANCHAUDHARI/SUDARSHANCHAUDHARI) | Android, AI-agent tooling, QA engineering, and independent products from SudarshanTechLabs | Unknown | Public |
 | [Website](https://github.com/SUDARSHANCHAUDHARI/Website) | Portfolio and engineering platform — SudarshanTechLabs. Next.js, TypeScript, Tailwind CSS. | TypeScript | Private |
