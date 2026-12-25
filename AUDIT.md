@@ -1,30 +1,33 @@
 # STL Website Portfolio Category Audit
 
-Audit date: 2026-08-10
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 2 repositories; README.md now lists 4 (the SUDARSHANCHAUDHARI profile repository was added on 2026-10-19; .github on 2026-12-24), so the figures below are out of date.
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 2
+- Repositories: 4
 - Private: 1
-- Public: 1
+- Public: 3
 - Archived: 0
-- Root README present: 2/2
-- Local repositories with uncommitted changes: 1/2
+- Root README present: 4/4
+- Local repositories with uncommitted changes: 2/4
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
 | HTML | 1 |
-| TypeScript | 1 |
+| MDX | 1 |
+| Python | 1 |
+| Unknown | 1 |
+
+GitHub reports no primary language for `.github`.
 
 ## Local worktrees requiring care
 
 These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
 
-- GithubPortfolio (2 status entries)
+- GithubPortfolio (1 status entry)
+- SUDARSHANCHAUDHARI (5 status entries)
 
 ## Missing root README files
 
