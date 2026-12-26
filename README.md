@@ -1,6 +1,8 @@
 # STL Website Portfolio Catalog
 
-Private umbrella catalog for the **4** repositories in the SudarshanTechLabs **STL Website Portfolio** category.
+Catalog of the **4** repositories in the SudarshanTechLabs **STL Website Portfolio** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
